@@ -29,7 +29,7 @@ git clone [https://github.com/Doge-485/TRIEGLE.-PROGRAMA-DE-AUTOCOMPLETACI-N-DE-
 
 ***2. Verificar la Base de Datos de Palabras (diccionario.txt)***
 El sistema depende de un archivo de persistencia no volátil para alimentar el árbol Trie.
-Asegúrese de que el archivo llamado diccionario.txt esté ubicado exactamente en la raíz del proyecto (al mismo nivel que los archivos .java y este archivo README.md). El archivo debe tener al rededor de unas 80000 palabras.
+Asegúrese de que el archivo llamado diccionario.txt esté ubicado exactamente en la raíz del proyecto (al mismo nivel que los archivos .java y este archivo README.md). El archivo tiene al rededor de unas 80000 palabras, las cuales, se les puede añadir o quitar y se verán reflejados en el programa.
 
 ***3. Apertura en NetBeans IDE***
 Inicie su entorno NetBeans IDE.

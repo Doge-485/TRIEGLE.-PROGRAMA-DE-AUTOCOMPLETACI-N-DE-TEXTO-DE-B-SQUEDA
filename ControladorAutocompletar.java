@@ -39,7 +39,7 @@ public class ControladorAutocompletar {
             String linea;
             while ((linea = lector.readLine()) != null) {
                 if (!linea.trim().isEmpty()) {
-                    // Almacenamos las palabras en el Trie de forma normalizada (sin tildes y en minúsculas)
+                    
                     modelo.insertar(normalizarTexto(linea.trim()));
                 }
             }
@@ -80,17 +80,14 @@ public class ControladorAutocompletar {
             return;
         }
 
-        // Normalizamos el prefijo que escribe el usuario para que coincida con la estructura del Trie
-        String prefijoNormalizado = normalizarTexto(prefijo);
+                String prefijoNormalizado = normalizarTexto(prefijo);
         List<String> sugerencias = modelo.buscarPrefijo(prefijoNormalizado);
         
         vista.actualizarSugerencias(sugerencias);
     }
 
-    /**
-     * Convierte el texto a minúsculas y elimina acentos, tildes y diéresis.
-     */
-    private String normalizarTexto(String texto) {
+
+        private String normalizarTexto(String texto) {
         if (texto == null) {
             return "";
         }

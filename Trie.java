@@ -20,8 +20,7 @@ public class Trie {
         }
         
         NodoTrie actual = raiz;
-        String palabraLimpiada = palabra.trim().toLowerCase(); // Normalización
-
+        String palabraLimpiada = palabra.trim().toLowerCase(); 
         for (int i = 0; i < palabraLimpiada.length(); i++) {
             char c = palabraLimpiada.charAt(i);
             
@@ -47,7 +46,7 @@ public class Trie {
             char c = prefijoLimpio.charAt(i);
             actual = actual.getHijos().get(c);
             if (actual == null) {
-                return resultados; // No hay coincidencias en el grafo
+                return resultados; 
             }
         }
 

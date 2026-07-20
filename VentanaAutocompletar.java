@@ -59,9 +59,7 @@ public class VentanaAutocompletar extends javax.swing.JFrame {
         modeloLista = new DefaultListModel<>();
         listaSugerencias.setModel(modeloLista);
         
-        // Limpiamos los elementos de prueba (Item 1, Item 2...) para que inicie vacía
-        modeloLista.clear(); 
-        
+                
         this.setTitle("Sistema de Autocompletado - Trie");
         this.setLocationRelativeTo(null);
         
@@ -183,3 +181,4 @@ public class VentanaAutocompletar extends javax.swing.JFrame {
     private javax.swing.JTextField txtBusqueda;
     // End of variables declaration//GEN-END:variables
 }
+
