@@ -71,4 +71,4 @@ Para resolver las dependencias nativas y compilar los componentes de la interfaz
 
 **Asignatura:** TPIII Sección 2 - Semestre IV
 
-**Docente:** Dubrasca Roca
+**Docente:** Dubraska Roca
